@@ -1,67 +1,90 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>My Profile</title>
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      background-color: #f4f4f4;
-      margin: 0;
-      padding: 0;
-    }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Profile</title>
 
-    .container {
-      max-width: 600px;
-      margin: 40px auto;
-      background: #ffffff;
-      padding: 20px;
-      border-radius: 10px;
-      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
-      text-align: center;
-    }
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
 
-    img {
-      width: 150px;
-      height: 150px;
-      border-radius: 50%;
-      object-fit: cover;
-      margin-bottom: 15px;
-    }
+  body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
 
-    h1 {
-      margin-bottom: 10px;
-    }
+  .container {
+    width: 420px;
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    padding: 30px;
+    text-align: center;
+    transition: transform 0.3s ease;
+  }
 
-    .info {
-      text-align: left;
-      margin-top: 20px;
-    }
+  .container:hover {
+    transform: translateY(-5px);
+  }
 
-    .info p {
-      margin: 8px 0;
-    }
+  img {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #667eea;
+    margin-bottom: 15px;
+  }
 
-    .label {
-      font-weight: bold;
-    }
-  </style>
+  h1 {
+    margin-bottom: 15px;
+    color: #333;
+  }
+
+  .info {
+    text-align: left;
+    margin-top: 20px;
+  }
+
+  .info p {
+    margin: 10px 0;
+    padding: 8px;
+    background: #f7f7f7;
+    border-radius: 8px;
+    font-size: 15px;
+  }
+
+  .label {
+    font-weight: bold;
+    color: #667eea;
+  }
+</style>
 </head>
+
 <body>
-  <div class="container">
-    <!-- Replace the image source with your own picture -->
-    <img src="PAMAT, FELMA F TOG_8384 (1).jpg" alt="Profile Picture">
 
-    <h1>Felma F. Pamat</h1>
+<div class="container">
+  <!-- Replace with your picture -->
+  <img src="PAMAT, FELMA F TOG_8384 (1).jpg" alt="Profile Picture">
 
-    <div class="info">
-      <p><span class="label"><h3>Address:</h3> Prk. 7, Lanipao, Lala, Lanao del Norte</span></p>
-      <p><span class="label"><h3>AWork:</h3> Faculty</span></p>
-      <p><span class="label"><h3>Work Address:</h3> Christ the King College de Maranding, Inc.</span></p>
-      <p><span class="label"><h3>Degree Earned:</h3> Bachelor of Science in Computer Science</span></p>
-      <p><span class="label"><h3>Specialization:</h3> Teaching</span></p>
-    </div>
+  <h1>Felma F. Pamat</h1>
+
+  <div class="info">
+    <p><span class="label">Address:</span> Prk. 7, Lanipao, Lala, Lanao del Norte</p>
+    <p><span class="label">Work:</span> Faculty</p>
+    <p><span class="label">Work Address:</span> Christ the King College de Maranding, Inc.</p>
+    <p><span class="label">Degree Earned:</span> Bachelor of Science in Computer Science</p>
+    <p><span class="label">Specialization:</span> Teaching</p>
   </div>
+</div>
+
 </body>
 </html>
